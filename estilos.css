@@ -1,0 +1,68 @@
+
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe4ef, #e9dcff);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Título */
+p {
+    color: #c76b99;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    text-align: center;
+    font-style: oblique ;
+}
+
+/* Lista de productos */
+ul {
+    list-style: none;
+    background-color: #fffafd;
+    width: 100%;
+    max-width: 380px;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(190, 120, 160, 0.20);
+    border: 3px solid #f8cadd;
+}
+
+/* Elementos de la lista */
+li {
+    background-color: #ffeaf2;
+    color: #9c5277;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+li:hover {
+    background-color: #edddff;
+    color: #8154a5;
+    transform: scale(1.04);
+    cursor: pointer;
+}
+
+/* Decoración */
+li::before {
+    content: "💗";
+    color: #e58ab2;
+    font-size: 20px;
+    margin-right: 8px;
+}
